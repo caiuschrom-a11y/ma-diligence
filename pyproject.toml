@@ -1,0 +1,14 @@
+[project]
+name = "ma-diligence"
+version = "0.1.0"
+description = "On-prem M&A due-diligence Q&A. Boutique IBs spin up an instance per engagement; documents never leave the deal team."
+requires-python = ">=3.11"
+dependencies = ["openai>=1.55.0", "click>=8.1.0", "pydantic>=2.9.0", "tenacity>=9.0.0", "PyPDF2>=3.0.0"]
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+[project.scripts]
+diligence = "src.cli:cli"
